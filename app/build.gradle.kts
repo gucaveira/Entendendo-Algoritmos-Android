@@ -7,15 +7,15 @@ plugins {
 }
 
 android {
-    namespace = "com.rocha.gustavo.entendendoalgoritmos"
-    compileSdk = 35
+    namespace = libs.versions.nameSpaceBase.get()
+    compileSdk = libs.versions.compileSdkVersion.get().toInt()
 
     defaultConfig {
-        applicationId = "com.rocha.gustavo.entendendoalgoritmos"
-        minSdk = 24
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        applicationId = libs.versions.nameSpaceBase.get()
+        minSdk = libs.versions.minSdkVersion.get().toInt()
+        targetSdk =  libs.versions.targetVersion.get().toInt()
+        versionCode = libs.versions.versionCode.get().toInt()
+        versionName = libs.versions.versionName.get()
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -43,6 +43,8 @@ android {
 }
 
 dependencies {
+
+    implementation(project(":algorithms:graph"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)

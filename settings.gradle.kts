@@ -21,4 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "EntendendoAlgoritmos"
 include(":app")
- 
+include(":algorithms:graph")
