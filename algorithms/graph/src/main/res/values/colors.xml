@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="defaultVertexCurrent">#FEDD00</color>
+    <color name="defaultVertexUnvisited">#DBEAEB</color>
+    <color name="defaultVertexVisited">#B4E8B3</color>
+    <color name="defaultStarVertex">#FE4600</color>
+    <color name="defaultTargetVertex">#fe46ef</color>
+    <color name="edgeDefault">#e8f0ec</color>
+    <color name="edgeHighlighted">#ff033e</color>
+    <color name="defaultPath">#fe4600</color>
+</resources>

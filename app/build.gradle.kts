@@ -45,6 +45,8 @@ android {
 dependencies {
 
     implementation(project(":algorithms:graph"))
+    implementation(project(":algorithms:sort"))
+    implementation(project(":algorithms:baseView"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
